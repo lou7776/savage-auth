@@ -2,7 +2,10 @@
 
 A small Express + MongoDB message board with local email/password authentication. Logged-in users can post messages, upvote/downvote, and delete them.
 
+**Demo Link**: https://savage-auth-gvl3.onrender.com/profile
 
+
+<img width="1227" height="699" alt="Screenshot 2026-12-06 at 2 39 55 AM" src="https://github.com/user-attachments/assets/a2b801b5-ec5c-4a26-88c8-4a6618c76d09" />
 
 ## Tech Stack
 
